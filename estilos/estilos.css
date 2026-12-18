@@ -17,6 +17,37 @@ tbody,tr,td {
 }
 
 /* Index */
+.cabecera {
+  background-color: #111;
+  position: sticky;   /* se queda arriba al hacer scroll */
+  top: 0;
+  z-index: 1000;
+}
+
+.menu-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+}
+
+.menu-principal ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;   /* quita los puntos de la lista */
+  margin: 0;
+  padding: 0;
+}
+
+.menu-principal a {
+  color: white;
+  text-decoration: none;
+}
+
+.menu-principal a:hover {
+  color: #ff9800;
+}
+
 table img {
     width: 200px;
     height: 200px;
@@ -492,3 +523,17 @@ img {
 
 
 /* Transporte */
+
+
+/*Responsive*/
+@media (max-width: 600px) {
+  .menu-principal {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .menu-principal ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+}
