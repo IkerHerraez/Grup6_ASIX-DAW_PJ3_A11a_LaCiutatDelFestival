@@ -1,3 +1,4 @@
+    /*fondo de todas las paginas en negro*/
 html,body {
     background-color: #10101c;
 }
@@ -10,24 +11,24 @@ p{
     color:#ffffff
 }
 
-<!-- Index -->
+/* Imágenes */
 
 img {
     width: 100%;
 }
 
-<!-- Hoteles -->
+/* Hoteles */
 
 
-<!-- Transporte -->
+/* Transporte */
 .etiqueta {
     color:#a78bfa
 }
 
-<!-- Restaurantes -->
+/* Restaurantes */
 
 
-<!-- Monumentos -->
+/* Monumentos */
 
 .pagina-monumentos {
         
