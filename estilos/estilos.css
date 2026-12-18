@@ -16,6 +16,16 @@ tbody,tr,td {
 }
 
 /* Index */
+table img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+tbody,tr,td {
+    font-size: 20px;
+}
 
 /* Imágenes */
 
