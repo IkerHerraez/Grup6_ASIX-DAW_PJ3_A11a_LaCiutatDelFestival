@@ -59,3 +59,311 @@ img {
 
 
 /* Transporte */
+/* CONFIGURACIÓN GENERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #252525;
+    line-height: 1.6;
+}
+
+/* CABECERA Y MENÚ DE NAVEGACIÓN*/
+.cabecera-nav {
+    width: 100%;
+    background-color: #171717;
+    padding: 20px 30px;
+}
+
+.menu-principal ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.menu-principal a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+/*3. PORTADA DEL FESTIVAL */
+.transporte {
+    width: 100%;
+    min-height: 350px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    color: white;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.7),
+        rgba(0, 0, 0, 0.7)
+    ),
+    url("../imagenes/festival.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.primer-contenido {
+    max-width: 850px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: #f5a623;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.primer-contenido h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.primer-contenido p {
+    font-size: 18px;
+}
+
+
+/* 4. SECCIÓN PRINCIPAL DE TRANSPORTE */
+.seccion-transporte {
+    max-width: 1250px;
+    margin: auto;
+    padding: 60px 30px;
+}
+
+.transporte-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.transporte-intro h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.transporte-intro p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* 5. MAPA Y OPCIONES DE TRANSPORTE */
+.mapa-y-transporte {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: stretch;
+}
+
+/* Columnas */
+.mapa-columna,
+.informacion-columna {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.mapa-columna h3,
+.informacion-columna h3 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+/* MAPA */
+.mapa {
+    width: 100%;
+    height: 380px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+
+/* ENLACE DE GOOGLE MAPS */
+.direccion {
+    margin-top: 20px;
+}
+
+.direccion a {
+    color: #d88700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.direccion a:hover {
+    text-decoration: underline;
+}
+
+
+/* INFORMACIÓN DE LOS TRANSPORTES */
+.informacion-columna > div {
+    background-color: #f7f7f7;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 4px solid #f5a623;
+    border-radius: 8px;
+}
+
+.informacion-columna h4 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.informacion-columna p {
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.informacion-columna a {
+    color: #d88700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.informacion-columna a:hover {
+    text-decoration: underline;
+}
+
+
+/* 6. TABLA DE HORARIOS*/
+
+.horarios {
+    width: 100%;
+    background-color: white;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.horarios h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.horarios > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+/* Contenedor de la tabla */
+.tabla-general {
+    max-width: 1100px;
+    margin: auto;
+    overflow-x: auto;
+}
+
+/* Tabla */
+.tabla-transporte {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.tabla-transporte th {
+    background-color: #202020;
+    color: white;
+    padding: 18px;
+    text-align: left;
+}
+
+.tabla-transporte td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-transporte tbody tr:hover {
+    background-color: #f5f5f5;
+}
+
+.tabla-transporte a {
+    color: #d88700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*7. CONSEJOS */
+.consejos-transporte {
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px 30px;
+    text-align: center;
+}
+
+/* Distribución de los consejos */
+.consejos {
+    display: grid;
+}
+
+/* Títulos de los consejos */
+.consejos h3 {
+    background-color: rgb(178, 177, 177);
+    color: rgb(9, 9, 8);
+    padding: 20px;
+}
+
+/* Texto de los consejos */
+.consejos p {
+    background-color: rgb(18, 17, 17);
+    color: #f3efef;
+    padding: 20px; 
+}
+
+/*8. FOOTER*/
+.footer-transporte {
+    width: 100%;
+    background-color:black;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.footer-transporte p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+/*9. BOTÓN FLOTANTE CÓMO LLEGAR*/
+.boton-flotante {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+
+    background-color: #f5a623;
+    color: #171717;
+
+    padding: 15px 25px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-flotante:hover {
+    background-color: #ffc04d;
+    transform: translateY(-3px);
+}
