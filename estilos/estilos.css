@@ -4,11 +4,12 @@ html,body {
 }
 
 h1,h2,h3,h4,h5,h6 {
-    color:#a78bfa
+    color:#a78bfa;
 }
 
 p{
-    color:#ffffff
+    color:#ffffff;
+    font-size: 17px;
 }
 
 tbody,tr,td {
