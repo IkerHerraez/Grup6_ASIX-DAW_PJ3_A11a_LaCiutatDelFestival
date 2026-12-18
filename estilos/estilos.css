@@ -36,6 +36,8 @@ img {
 
 /* Monumentos */
 
+/* ===== Monumentos ===== */
+
 .monumentos {
   display: flex;
   flex-direction: column;
@@ -44,33 +46,28 @@ img {
   margin: 0 auto;
 }
 
-/* Cada artículo coloca la imagen y el texto en dos columnas */
 .monumentos article {
   display: flex;
   align-items: center;
   gap: 2rem;
 }
 
-/* Invierte las secciones pares para crear el zigzag */
 .monumentos article:nth-child(even) {
   flex-direction: row-reverse;
 }
 
-/* La imagen y el bloque de texto ocupan la mitad del artículo */
 .monumentos article figure,
 .monumentos article div {
   flex: 1;
   min-width: 0;
 }
 
-/* Evita márgenes predeterminados en figure */
 .monumentos article figure {
   margin: 0;
   overflow: hidden;
   border-radius: 12px;
 }
 
-/* Ajusta la imagen al espacio disponible */
 .monumentos article img {
   display: block;
   width: 100%;
@@ -79,12 +76,10 @@ img {
   transition: transform 0.3s ease;
 }
 
-/* Efecto extra: amplía un poco la imagen al pasar el ratón */
 .monumentos article figure:hover img {
   transform: scale(1.05);
 }
 
-/* Espaciado y lectura del texto */
 .monumentos article h3 {
   margin-top: 0;
 }
@@ -94,10 +89,154 @@ img {
   line-height: 1.6;
 }
 
-/* En móvil, todas las imágenes aparecen encima del texto */
 @media (max-width: 700px) {
   .monumentos {
     width: 92%;
+  }
+
+  .monumentos article,
+  .monumentos article:nth-child(even) {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .monumentos article img {
+    height: auto;
+    max-height: 320px;
+  }
+}
+
+
+
+/* ===== Cabecera y navegación ===== */
+
+.cabecera-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 5%;
+  background-color: #191827;
+  border-bottom: 1px solid #39334f;
+}
+
+.cabecera-nav h1 {
+  margin: 0;
+  color: #b69cff;
+}
+
+.nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav a {
+  display: inline-block;
+  padding: 0.65rem 1rem;
+  color: #eee8ff;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.nav a:hover {
+  background-color: #6f4dbf;
+}
+
+
+/* ===== Introducción a Monumentos ===== */
+
+.monumentos-intro {
+  width: min(1100px, 90%);
+  margin: 3rem auto 2rem;
+}
+
+.monumentos-intro h2 {
+  color: #b69cff;
+  font-size: clamp(1.7rem, 3vw, 2.4rem);
+}
+
+.monumentos-intro p {
+  color: #eeeaf5;
+  line-height: 1.7;
+}
+
+
+/* ===== Filas Flexbox de Monumentos ===== */
+
+.monumentos {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: min(1100px, 90%);
+  margin: 0 auto 3rem;
+}
+
+.monumentos article {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1.25rem;
+  color: #eeeaf5;
+  background-color: #191827;
+  border: 1px solid #39334f;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 20%);
+}
+
+/* Invierte las filas pares para formar el zigzag */
+.monumentos article:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.monumentos article figure,
+.monumentos article div {
+  flex: 1;
+  min-width: 0;
+}
+
+.monumentos article figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.monumentos article img {
+  display: block;
+  width: 100%;
+  height: 320px;
+  color: #eeeaf5;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+/* Efecto extra de zoom */
+.monumentos article figure:hover img {
+  transform: scale(1.05);
+}
+
+.monumentos article h3 {
+  color: #b69cff;
+}
+
+.monumentos article p {
+  line-height: 1.7;
+}
+
+
+/* ===== Adaptación a móvil ===== */
+
+@media (max-width: 700px) {
+  .cabecera-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav ul {
+    gap: 0.4rem;
   }
 
   .monumentos article,
