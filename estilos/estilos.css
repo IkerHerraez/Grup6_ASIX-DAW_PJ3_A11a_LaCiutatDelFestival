@@ -1,3 +1,4 @@
+    /*fondo de todas las paginas en negro*/
 html,body {
     background-color: #10101c;
 }
@@ -12,6 +13,9 @@ p{
 
 /* Index */
 
+/* Imágenes */
+
+
 img {
     width: 100%;
 }
@@ -21,7 +25,16 @@ img {
 
 /* Transporte */
 
+
 /* Restaurantes */
+
+
+.etiqueta {
+    color:#a78bfa
+}
+
+/* Restaurantes */
+
 
 /* Monumentos */
 
