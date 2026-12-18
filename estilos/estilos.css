@@ -1,0 +1,35 @@
+    /*fondo de todas las paginas en negro*/
+html,body {
+    background-color: #10101c;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    color:#a78bfa
+}
+
+p{
+    color:#ffffff
+}
+
+/* Imágenes */
+
+img {
+    width: 100%;
+}
+
+/* Hoteles */
+
+
+/* Transporte */
+.etiqueta {
+    color:#a78bfa
+}
+
+/* Restaurantes */
+
+
+/* Monumentos */
+
+.pagina-monumentos {
+        
+}
