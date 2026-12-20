@@ -506,7 +506,83 @@ img {
 
 
 
+/* Restaurants */
+.intro-restaurants {
+  text-align: center;          
+  padding: 30px 20px;          
+}
 
+/* Contenedor de los 9 restaurantes */
+.tabla-restaurantes {
+  display: flex;               
+  flex-wrap: wrap;             
+  gap: 20px;                   
+  max-width: 1200px;           
+  margin: 0 auto;              
+  padding: 20px;
+}
+
+/* Cada tarjeta: 3 por fila */
+.card-restaurante {
+  width: calc((100% - 40px) / 3); 
+  background: white;
+  border-radius: 10px;         
+  overflow: hidden;            
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);  
+}
+
+/* Foto y etiqueta */
+.card-restaurante .card-img {
+  position: relative;          
+}
+
+.card-restaurante .card-img img {
+  display: block;              
+  width: 100%;                 
+  height: 150px;               
+  object-fit: cover;          
+}
+
+.card-restaurante .etiqueta-recomendado {
+  position: absolute;          
+  top: 10px;                   
+  left: 10px;                  
+  background: red;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+/* Texto de la tarjeta */
+.card-restaurante .card-body {
+  padding: 15px;
+}
+
+.card-restaurante .card-tipus {
+  color: gray;
+}
+
+.card-restaurante .puntuacion {
+  color: gold;                 
+}
+
+.card-restaurante .precio {
+  font-weight: bold;           
+}
+
+/* Tablet: 2 tarjetas por fila */
+@media (max-width: 992px) {
+  .card-restaurante {
+    width: calc((100% - 20px) / 2);
+  }
+}
+
+/* Móvil: 1 tarjeta por fila */
+@media (max-width: 600px) {
+  .card-restaurante {
+    width: 100%;
+  }
+}
 
 
 
