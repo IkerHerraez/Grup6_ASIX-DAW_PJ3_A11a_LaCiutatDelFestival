@@ -525,7 +525,7 @@ img {
 /* Cada tarjeta: 3 por fila */
 .card-restaurante {
   width: calc((100% - 40px) / 3); 
-  background: white;
+  background: black;
   border-radius: 10px;         
   overflow: hidden;            
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);  
@@ -559,7 +559,7 @@ img {
 }
 
 .card-restaurante .card-tipus {
-  color: gray;
+  color: grey;
 }
 
 .card-restaurante .puntuacion {
