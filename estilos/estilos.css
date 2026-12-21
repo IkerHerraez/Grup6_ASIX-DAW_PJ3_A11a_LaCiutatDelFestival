@@ -22,9 +22,10 @@ tbody,tr,td {
     color: #ffffff;
 }
 
-/* Quita los espaciosno "rellenos" de la web */
 body {
-  margin: 0;
+  margin: 0; /* Quita los espacios no "rellenos" de la web */
+  font-family: "Times New Roman", Times, serif; /*tipo de letra de todo el contenido */
+  line-height: 1.5; /*separacion de las lineas de toda la web*/
 }
 
 /*estilo para el menu de redirecciones*/
