@@ -80,219 +80,187 @@ img {
 }
 
 /* Hoteles */
-.hero-carousel {
-    width: 100%;
-    margin-bottom: 25px;
+.titulo-hoteles {
+  text-align: center;
+  padding: 20px
 }
 
-.carousel-img {
+.carrusel img {
     height: 450px;
-    object-fit: cover; /* Recorta la foto sin deformarla */
+    object-fit: contain; /* Recorta la foto sin deformarla */
 }
 
-/* Apartado de colaboración con Booking.es */
-.booking-promo {
-    max-width: 1200px;
-    margin: 0 auto 30px auto;
-    padding: 25px 20px;
-    background-color: #003580; /* Azul corporativo Booking */
-    color: #ffffff;
-    border-radius: 10px;
+
+
+.descuento {
+    background-color: #003580;
+    color: white;
     text-align: center;
-}
-
-.booking-promo h2 span {
-    color: #febb02;
-}
-
-.promo-code-box {
-    margin-top: 15px;
-    font-size: 1.1rem;
-}
-
-.promo-code {
-    background-color: #febb02;
-    color: #111111;
-    padding: 6px 14px;
-    border-radius: 5px;
-    letter-spacing: 1px;
-}
-
-/* Layout principal: Sidebar a la izquierda + Lista a la derecha */
-.hotels-layout {
-    max-width: 1200px;
-    margin: 0 auto 50px auto;
-    padding: 0 20px;
-    display: flex;
-    gap: 30px;
-    align-items: flex-start; /* Necesario para que funcione position: sticky */
-}
-
-/* Sidebar fijo en Desktop */
-.hotels-sidebar {
-    width: 250px;
-    flex-shrink: 0;
-    background-color: #f4f4f4;
     padding: 20px;
-    border-radius: 10px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+.descuento h2 span {
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+.descuento h2 {
+    color: #ffcc00;
+}
+
+
+.contenedor-hoteles {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    align-items: flex-start; /* Necesario para que el sidebar se quede fijo */
+}
+
+
+/* 4A. BARRA LATERAL DE FILTROS (izquierda) */
+.sidebar {
+    width: 200px;
+    padding: 15px;
+    border-radius: 8px;
     position: sticky;
     top: 20px;
+    border: 3px solid #ffcc00;
+    background-color :black;
 }
 
-.hotels-sidebar h3 {
-    margin-bottom: 15px;
-    border-bottom: 2px solid #ccc;
-    padding-bottom: 8px;
-}
-
-.filter-group {
-    margin-bottom: 20px;
-}
-
-.filter-group h4 {
-    font-size: 1rem;
-    margin-bottom: 8px;
-}
-
-.filter-list {
+.sidebar ul {
     list-style: none;
     padding: 0;
     margin: 0;
 }
 
-.filter-list li {
-    margin-bottom: 8px;
+.sidebar li {
+    margin-bottom: 10px;
 }
 
-.filter-list a {
+.sidebar a {
     text-decoration: none;
-    color: #333333;
-    transition: color 0.2s;
+    color: white;
 }
 
-.filter-list a:hover {
+.sidebar hr {
+    border: 2px solid white;
+    margin: 5px 0;
+}
+
+.sidebar a:hover {
     color: #003580;
     font-weight: bold;
 }
 
-/* Columna derecha con los hoteles */
-.hotels-list {
+
+/* 4B. LISTA DE HOTELES (derecha) */
+.lista-hoteles {
     flex: 1;
+}
+
+.hotel {
     display: flex;
-    flex-direction: column;
-    gap: 25px;
+    justify-content: flex-start; /* Empuja el botón hacia abajo */
+    align-items: flex-start;
+    gap: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 3px solid #ffcc00;
+    border-radius: 8px;
+    background-color :black;
 }
 
-.hotel-card {
-    display: flex;
-    background-color: #ffffff;
-    border: 1px solid #e0e0e0;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+.hotel img {
+    width: 220px;
+    height: 160px;
+    object-fit: scale-down;
+    border-radius: 5px;
 }
 
-.hotel-featured {
-    border: 2px solid #febb02;
-}
-
-.hotel-card img {
-    width: 280px;
-    height: 220px;
-    object-fit: cover;
-    flex-shrink: 0;
-}
-
-.hotel-info {
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.hotel-badge {
-    display: inline-block;
-    width: fit-content;
-    background-color: #febb02;
-    color: #111;
-    font-size: 0.8rem;
-    font-weight: bold;
-    padding: 4px 10px;
-    border-radius: 4px;
-    margin-bottom: 8px;
-}
-
-.hotel-meta {
-    font-weight: bold;
-    color: #555555;
-    margin-bottom: 10px;
-}
-
-.btn-hotel {
-    display: inline-block;
-    width: fit-content;
-    margin-top: 10px;
-    padding: 10px 18px;
+.hotel button {
+  justify-self: rightv; /* Empuja el botón hacia abajo */
     background-color: #003580;
-    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.hotel button a {
+    color: white;
     text-decoration: none;
-    border-radius: 6px;
-    transition: background-color 0.2s;
+    font-weight: bold;
+    font-size: 14px;
 }
 
-.btn-hotel:hover {
-    background-color: #00224f;
+.hotel button:hover {
+    background-color: #006ce4;
 }
 
-/* =========================================================
-   RESPONSIVE: Tablet y Móvil (Sidebar arriba en horizontal)
-   ========================================================= */
+/* ===================================== */
+/* 5. PIE DE PAGINA (abajo del todo)     */
+/* ===================================== */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+
+/* ===================================== */
+/* 6. RESPONSIVE (para moviles)          */
+/* ===================================== */
 @media (max-width: 768px) {
-    .carousel-img {
-        height: 250px;
+    /* Menu en columna */
+    header {
+        flex-direction: column;
+        gap: 10px;
     }
 
-    .hotels-layout {
+    /* Carrusel mas bajito en movil */
+    .carrusel img {
+        height: 220px;
+    }
+
+    /* Sidebar arriba y hoteles abajo */
+    .contenedor-hoteles {
         flex-direction: column;
     }
 
-    /* La sidebar pasa a ser un menú horizontal arriba */
-    .hotels-sidebar {
+    .sidebar {
         width: 100%;
         position: static;
-        padding: 15px;
     }
 
-    .filter-list {
+    /* Filtros en horizontal */
+    .sidebar ul {
         display: flex;
         flex-wrap: wrap;
         gap: 10px;
     }
 
-    .filter-list li {
+    .sidebar li {
         margin-bottom: 0;
     }
 
-    .filter-list a {
-        display: inline-block;
-        background-color: #ffffff;
-        padding: 6px 12px;
-        border-radius: 20px;
-        border: 1px solid #ccc;
-        font-size: 0.9rem;
-    }
-
-    /* Las tarjetas de hotel se apilan en vertical en móvil */
-    .hotel-card {
+    /* Tarjeta de hotel: foto arriba y texto abajo */
+    .hotel {
         flex-direction: column;
     }
 
-    .hotel-card img {
+    .hotel img {
         width: 100%;
-        height: 200px;
     }
 }
-
 /* Restaurantes */
 
 

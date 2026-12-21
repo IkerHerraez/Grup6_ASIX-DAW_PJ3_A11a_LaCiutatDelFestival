@@ -3,18 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alojamiento - StandBy Festival Zaragoza</title>
+    <title>Hoteles - StandBy Festival</title>
 
-    <!-- Bootstrap CSS para el carrusel de la cabecera (Rol 4) -->
+    <!-- Bootstrap para el carrusel -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     
-    <!-- Único archivo CSS global del proyecto -->
     <link rel="stylesheet" href="../estilos/estilos.css">
 </head>
 <body>
 
-    <!-- Menú principal común a todas las páginas del festival -->
     <header class="cabecera">
+<<<<<<< HEAD
      <nav class="menu-principal">
       <a href="../index.html" class="logo"><strong>Zaragoza</strong></a>
        <ul>
@@ -24,202 +23,175 @@
         <li><a href="mapa_transport.html">Mapa de transporte</a></li>
        </ul>
      </nav>
+=======
+        <nav class="menu-principal">
+            <a href="hotels.html" class="logo"><strong>Zaragoza</strong></a>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="monuments.html">Patrimonio</a></li>
+                <li><a href="restaurants.html">Restaurantes</a></li>
+                <li><a href="mapa_transport.html">Mapa y Transporte</a></li>
+            </ul>
+        </nav>
+>>>>>>> ae5565377df0fb08ad9ab4837fae6653f5647396
     </header>
 
-    <!-- SECCIÓN EXTRA: Carrusel de Bootstrap antes del resto de elementos (Hotel Principal) -->
-    <section class="hero-carousel">
-        <div id="carouselPalafox" class="carousel slide" data-bs-ride="carousel">
-            <!-- Indicadores inferiores -->
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#carouselPalafox" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
-                <button type="button" data-bs-target="#carouselPalafox" data-bs-slide-to="1" aria-label="Foto 2"></button>
-                <button type="button" data-bs-target="#carouselPalafox" data-bs-slide-to="2" aria-label="Foto 3"></button>
-            </div>
+    <h2 class="titulo-hoteles">Hoteles recomendados para el StandBy Festival</h2>
 
-            <!-- Imágenes del carrusel (sustituye las rutas por tus fotos locales en la carpeta img/) -->
+    <!-- Carrusel de fotos -->
+    <section class="carrusel">
+        <div id="carouselPalafox" class="carousel slide" data-bs-ride="carousel">
+            
+            <!-- Fotos que van pasando -->
             <div class="carousel-inner">
                 <div class="carousel-item active">
-                    <img src="img/palafox-1.jpg" class="d-block w-100 carousel-img" alt="Exterior Hotel Palafox Zaragoza">
-                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
-                        <h2>Hotel Palafox Zaragoza *****</h2>
-                        <p>Hotel oficial y principal del StandBy Festival en pleno centro de la ciudad.</p>
-                    </div>
+                    <img src="../img/palafox_fuera(1).jpg" class="d-block w-100" alt="Hotel Palafox Zaragoza">
                 </div>
                 <div class="carousel-item">
-                    <img src="img/palafox-2.jpg" class="d-block w-100 carousel-img" alt="Habitaciones Hotel Palafox">
-                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
-                        <h2>Comodidad y descanso</h2>
-                        <p>Habitaciones amplias a un paso de la zona de ocio y transporte al festival.</p>
-                    </div>
+                    <img src="../img/palafox_dentro.jpg" class="d-block w-100" alt="Habitacion Hotel Palafox">
                 </div>
                 <div class="carousel-item">
-                    <img src="img/palafox-3.jpg" class="d-block w-100 carousel-img" alt="Piscina y terraza Hotel Palafox">
-                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
-                        <h2>Relájate después de los conciertos</h2>
-                        <p>Disfruta de la piscina en la azotea con vistas a Zaragoza.</p>
-                    </div>
+                    <img src="../img/palafox_piscina.jpg" class="d-block w-100" alt="Piscina Hotel Palafox">
                 </div>
             </div>
 
-            <!-- Controles anterior/siguiente -->
+            <!-- Flecha izquierda (anterior) -->
             <button class="carousel-control-prev" type="button" data-bs-target="#carouselPalafox" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Anterior</span>
+                <span class="carousel-control-prev-icon"></span>
             </button>
+
+            <!-- Flecha derecha (siguiente) -->
             <button class="carousel-control-next" type="button" data-bs-target="#carouselPalafox" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Siguiente</span>
+                <span class="carousel-control-next-icon"></span>
             </button>
+
         </div>
     </section>
 
-    <!-- Apartado de colaboración con Booking.es -->
-    <section class="booking-promo">
-        <div class="booking-content">
-            <h2>Colaboración oficial con <span>Booking.es</span></h2>
-            <p>
-                ¿Vienes de fuera para el festival? Gracias a nuestro acuerdo con <strong>Booking.es</strong>,
-                disfruta de un <strong>15% de descuento</strong> en tu alojamiento durante las fechas del festival.
-            </p>
-            <p class="promo-code-box">
-                Usa el código: <strong class="promo-code">STANDBYFESTIVAL</strong>
-            </p>
-        </div>
+
+    <section class="descuento">
+        <h2>Colaboracion con <span>Booking.es</span></h2>
+        <p>Consigue un <strong>15% de descuento</strong> en tu alojamiento durante las fechas del festival usando el codigo: <strong>STANDBYFESTIVAL</strong></p>
     </section>
 
-    <!-- CONTENEDOR PRINCIPAL: Sidebar fijo a la izquierda + Listado de hoteles a la derecha -->
-    <main class="hotels-layout">
 
-        <!-- Sidebar de filtros (en móvil pasa arriba como menú horizontal) -->
-        <aside class="hotels-sidebar">
+    <main class="contenedor-hoteles">
+
+        <aside class="sidebar">
             <h3>Filtros</h3>
-            <div class="filter-group">
-                <h4>Por precio</h4>
-                <ul class="filter-list">
-                    <li><a href="#todos">Todos los precios</a></li>
-                    <li><a href="#economico">Económico (€)</a></li>
-                    <li><a href="#medio">Medio (€€)</a></li>
-                    <li><a href="#premium">Premium (€€€)</a></li>
-                </ul>
-            </div>
-            <div class="filter-group">
-                <h4>Por categoría</h4>
-                <ul class="filter-list">
-                    <li><a href="#palafox">5 Estrellas</a></li>
-                    <li><a href="#hiberus">4 Estrellas</a></li>
-                    <li><a href="#pilar-plaza">3 Estrellas</a></li>
-                    <li><a href="#baraka">Hostales</a></li>
-                </ul>
-            </div>
+            <hr>
+            <ul>
+                <li><a href="#palafox">5 Estrellas</a></li>
+                <li><a href="#hiberus">4 Estrellas</a></li>
+                <li><a href="#pilar">3 Estrellas</a></li>
+                <li><a href="#los-angeles">1 Estrella</a></li>
+                <hr>
+                <li><a href="#palafox">Caros (€€€)</a></li>
+                <li><a href="#hiberus">Intermedios (€€)</a></li>
+                <li><a href="#bb">Economicos (€)</a></li>
+
+            </ul>
         </aside>
 
-        <!-- Columna derecha con la información detallada de cada alojamiento -->
-        <section class="hotels-list" id="todos">
 
-            <!-- HOTEL PRINCIPAL -->
-            <article class="hotel-card hotel-featured" id="palafox">
-                <img src="img/hotel-palafox.jpg" alt="Hotel Palafox Zaragoza">
-                <div class="hotel-info">
-                    <span class="hotel-badge">Hotel Principal</span>
-                    <h3>Hotel Palafox Zaragoza</h3>
-                    <p class="hotel-meta">★★★★★ · Zona Centro · €€€</p>
-                    <p>
-                        Nuestro hotel oficial. Ubicado en el corazón de Zaragoza, destaca por su ambiente
-                        acogedor, habitaciones insonorizadas y una piscina en la azotea ideal para recuperar
-                        energías entre jornadas del festival.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Reservar con Booking.es (-15%)</a>
+        <section class="lista-hoteles">
+
+            <article class="hotel" id="palafox">
+                <img src="../img/palafox.jpg" alt="Hotel Palafox">
+                <div>
+                    <h2>Hotel Palafox Zaragoza (Principal)</h2>
+                    <p><strong>5 Estrellas | Precio: €€€</strong></p>
+                    <p>El hotel principal del festival, situado en el centro de Zaragoza con piscina y habitaciones muy comodas.</p>
+                <button class="booking-palafox" type="button">
+                    <a href="https://www.booking.com/hotel/es/palafox.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=9f7e7c8d3f5e9b6c8f5e9b6c8f5e9b6c&dist=0&keep_landing=1&sb_price_type=total&type=total&" target="_blank">Reservar</a>
+                </button>
+                </div>
+            </article>
+            
+
+            <article class="hotel" id="hiberus">
+                <img src="../img/hiberus.jpg" alt="Hotel Hiberus">
+                <div>
+                    <h2>Hotel Hiberus Zaragoza</h2>
+                    <p><strong>4 Estrellas | Precio: €€</strong></p>
+                    <p>Hotel moderno cerca del rio Ebro y bien comunicado con el recinto.</p>
+                <button class="booking-hiberus" type="button">
+                    <a href="https://www.booking.com/hotel/es/hiberus.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=9f7e7c8d3f5e9b6c8f5e9b6c8f5e9b6c&dist=0&keep_landing=1&sb_price_type=total&type=total&" target="_blank">Reservar</a>
+                </button>
                 </div>
             </article>
 
-            <!-- OTROS HOTELES -->
-            <article class="hotel-card" id="hiberus">
-                <img src="img/hotel-hiberus.jpg" alt="Hotel Hiberus Zaragoza">
-                <div class="hotel-info">
-                    <h3>Hotel Hiberus Zaragoza</h3>
-                    <p class="hotel-meta">★★★★ · Zona Expo · €€</p>
-                    <p>
-                        Alojamiento moderno con diseño contemporáneo y vistas al río Ebro. Muy bien conectado
-                        con los principales accesos y con zonas tranquilas para descansar.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
+            <article class="hotel" id="pilar">
+                <img src="../img/pilar.jpg" alt="Hotel Pilar Plaza">
+                <div>
+                    <h2>Hotel Pilar Plaza Zaragoza</h2>
+                    <p><strong>3 Estrellas | Precio: €€</strong></p>
+                    <p>Al lado de la Basilica del Pilar, ideal para visitar el centro entre conciertos.</p>
+                <button class="booking-pilar" type="button">
+                    <a href="https://www.booking.com/hotel/es/hotel-pilar-plaza.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=7c874a643d6f7f754ab1235f5abddf68&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1797874520&srpvid=72df2235e0eec74f25003db75e848f72&type=total&ucfs=1&" target="_blank">Reservar</a>
+                </button>
                 </div>
             </article>
 
-            <article class="hotel-card" id="pilar-plaza">
-                <img src="img/hotel-pilar-plaza.jpg" alt="Hotel Pilar Plaza Zaragoza">
-                <div class="hotel-info">
-                    <h3>Hotel Pilar Plaza Zaragoza</h3>
-                    <p class="hotel-meta">★★★ · Plaza del Pilar · €€</p>
-                    <p>
-                        Situado en un edificio histórico frente a la Basílica del Pilar. Perfecto si quieres
-                        combinar la música del festival con turismo por el casco antiguo y zona de tapas.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
+            <article class="hotel" id="zentral">
+                <img src="../img/zentral.jpg" alt="Hotel Zentral Ave">
+                <div>
+                    <h2>Hotel Zentral Ave Zaragoza</h2>
+                    <p><strong>4 Estrellas | Precio: €€</strong></p>
+                    <p>Muy cerca de la estacion del AVE, perfecto si vienes en tren.</p>
+                <button class="booking-zentral" type="button">
+                    <a href="https://www.booking.com/hotel/es/hotel-zentral-ave.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=7c874a643d6f7f754ab1235f5abddf68&dest_id=97177&dest_type=hotel&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1797874667&srpvid=21741ac78b29c79a3c9636a01a1a90e0&type=total&ucfs=1&" target="_blank">Reservar</a>
+                </button>
                 </div>
             </article>
 
-            <article class="hotel-card" id="zentral-ave">
-                <img src="img/hotel-zentral-ave.jpg" alt="Hotel Zentral Ave Zaragoza">
-                <div class="hotel-info">
-                    <h3>Hotel Zentral Ave Zaragoza</h3>
-                    <p class="hotel-meta">★★★★ · Estación Delicias · €€</p>
-                    <p>
-                        Muy cerca de la estación de tren AVE Zaragoza-Delicias. Ideal para festivaleros que
-                        llegan en transporte público desde otras ciudades y buscan máxima comodidad.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
+            <article class="hotel" id="bb">
+                <img src="../img/bb.jpg" alt="B&B Hotel Los Enlaces">
+                <div>
+                    <h2>B&B Hotel Zaragoza Los Enlaces Estacion</h2>
+                    <p><strong>3 Estrellas | Precio: €</strong></p>
+                    <p>Opcion barata y practica cerca de la estacion con desayuno.</p>
+                <button class="booking-bb" type="button">
+                    <a href="https://www.booking.com/hotel/es/aclosenlaces.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=7c874a643d6f7f754ab1235f5abddf68&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1797874763&srpvid=5895e7c07f2f24033d72fe0bcd5a4997&type=total&ucfs=1&" target="_blank">Reservar</a>
+                </button>
                 </div>
             </article>
 
-            <article class="hotel-card" id="bb-los-enlaces">
-                <img src="img/hotel-bb-enlaces.jpg" alt="B&B Hotel Zaragoza Los Enlaces Estación">
-                <div class="hotel-info">
-                    <h3>B&amp;B Hotel Zaragoza Los Enlaces Estación</h3>
-                    <p class="hotel-meta">★★★ · Zona Delicias · €</p>
-                    <p>
-                        Opción práctica y funcional cerca de la estación. Ofrece habitaciones cómodas, buen
-                        Wi-Fi y desayuno buffet para empezar el día con fuerza antes de salir a la ciudad.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
+            <article class="hotel" id="europa">
+                <img src="../img/europa.jpg" alt="Hotel Europa Utebo">
+                <div>
+                    <h2>Hotel Europa Utebo</h2>
+                    <p><strong>3 Estrellas | Precio: €</strong></p>
+                    <p>Situado en Utebo, a pocos minutos en coche de Zaragoza.</p>
+                <button class="booking-europa" type="button">
+                    <a href="https://www.booking.com/hotel/es/aclosenlaces.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=7c874a643d6f7f754ab1235f5abddf68&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=popularity&srepoch=1797874763&srpvid=5895e7c07f2f24033d72fe0bcd5a4997&type=total&ucfs=1&" target="_blank">Reservar</a>
+                </button>
                 </div>
             </article>
 
-            <article class="hotel-card" id="europa-utebo">
-                <img src="img/hotel-europa-utebo.jpg" alt="Hotel Europa Utebo">
-                <div class="hotel-info">
-                    <h3>Hotel Europa Utebo</h3>
-                    <p class="hotel-meta">★★★ · Utebo · €</p>
-                    <p>
-                        Situado en Utebo, a pocos minutos en coche o cercanías de Zaragoza. Alternativa muy
-                        interesante para grupos que buscan un precio más ajustado y facilidad de aparcamiento.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
-                </div>
-            </article>
-
-            <article class="hotel-card" id="baraka">
-                <img src="img/hostal-baraka.jpg" alt="Hostal Baraka Alagón">
-                <div class="hotel-info">
-                    <h3>Hostal Baraka Alagón</h3>
-                    <p class="hotel-meta">Hostal · Alagón · €</p>
-                    <p>
-                        La opción más económica en los alrededores (Alagón). Trato cercano, ambiente tranquilo
-                        y buena conexión por carretera con la capital aragonesa.
-                    </p>
-                    <a href="https://www.booking.com" target="_blank" class="btn-hotel">Ver en Booking.es</a>
-                </div>
-            </article>
+<article class="hotel" id="los-angeles">
+    <img src="../img/los-angeles.jpg" alt="Hotel Restaurante Los Angeles Alagon">
+    <div>
+        <h2>Hotel Restaurante Los Angeles Alagon</h2>
+        <p><strong>1 Estrella | Precio: €</strong></p>
+        <p>Alojamiento sencillo y comodo en Alagon con restaurante propio, ideal para descansar y bien comunicado por carretera.</p>
+        <button class="booking-los-angeles" type="button">
+            <a href="https://www.booking.com/hotel/es/restaurante-los-angeles.es.html?aid=304142&label=gen173nr-1FCAEoggI46AdIM1gEaLsBiAEBmAExuAEHyAEM2AEB6AEB-AECiAIBqAIDuALW8pGMBsACAdICJDRjYzQyYjYtZWI3Mi00ZDI5LWI0ZjUtYzQ4M2EwZDYxN2I32AIG4AIB&sid=7c874a643d6f7f754ab1235f5abddf68&dist=0&group_adults=2&group_children=0&hapos=1&hpos=1&no_rooms=1&req_adults=2&req_children=0&room1=A%2CA&sb_price_type=total&sr_order=distance_from_search&srepoch=1797874937&srpvid=1850473d8c1ca70019e92808f9712734&type=total&ucfs=1&" target="_blank">Reservar</a>
+        </button>
+    </div>
+</article>
 
         </section>
+
     </main>
 
-    <!-- Pie de página común -->
-    <footer class="site-footer">
-        <p>&copy; 2026 StandBy Festival · Guía Turística de Zaragoza</p>
+    <footer>
+        <p>© 2026 StandBy Festival · Zaragoza</p>
+        <p>Descansad, sin vosotros no hay ambiente</p>
     </footer>
 
-    <!-- Bootstrap JS necesario para que el carrusel funcione -->
+
+    <!-- Script de Bootstrap para que funcionen las flechas del carrusel -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
