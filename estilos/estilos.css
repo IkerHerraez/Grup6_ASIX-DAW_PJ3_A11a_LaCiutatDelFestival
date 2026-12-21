@@ -73,6 +73,11 @@ img {
 }
 
 /* Hoteles */
+.titulo-hoteles {
+  text-align: center;
+  padding: 20px
+}
+
 .carrusel img {
     height: 450px;
     object-fit: contain; /* Recorta la foto sin deformarla */
