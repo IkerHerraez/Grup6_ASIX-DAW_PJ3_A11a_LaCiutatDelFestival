@@ -22,9 +22,14 @@ tbody,tr,td {
     color: #ffffff;
 }
 
-/* Index */
+/* Quita los espaciosno "rellenos" de la web */
+body {
+  margin: 0;
+}
+
+/*estilo para el menu de redirecciones*/
 .cabecera {
-  background-color: #111;
+  background-color: #111111;
   position: sticky;   /* se queda arriba al hacer scroll */
   top: 0;
   z-index: 1000;
@@ -34,11 +39,12 @@ tbody,tr,td {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 10px 20px;
+  padding: 20px 30px;
+
 }
 
 .menu-principal ul {
-  display: flex;
+  display: flex; /*Se muestra de forma horizontal */
   gap: 20px;
   list-style: none;   /* quita los puntos de la lista */
   margin: 0;
@@ -51,9 +57,10 @@ tbody,tr,td {
 }
 
 .menu-principal a:hover {
-  color: #ff9800;
+  color: #ff9800; /*color del menu cuando se pasa el ratón por encima*/
 }
 
+/* Index */
 table img {
     width: 200px;
     height: 200px;
