@@ -1,69 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="estilos/estilos.css">
-    <link rel="stylesheet" href="estilos.css">
     <title>Home Zaragoza</title>
-    
 </head>
-<h1>La Ciutat del Festival</h1>
 <body>
-    <a href=./secciones/hotels.html>Hoteles</a>
-    <a href=./secciones/mapa_transport.html>Mapa de transporte</a>
-    <a href=./secciones/monuments.html>Monumentos</a>
-    <a href=./secciones/restaurants.html>Restaurantes</a>
-
-    <header>
-        <h2>Bienvenidos a Zaragoza</h2>
-        <p> 
-            Descubre todo lo que nuestra ciudad te ofrece durante la celebración del FestivaL. 
-            Hemos preparado una guia para que puedas aprovechar al máximo con las mejores recomendaciones. Tanto de hoteles, como de monumentos para visitar, 
-            como de restaurante y gastronomia a probar, etc. 
-            Además de poder ver el mapa de transporte de nuestra ciudad, y saber como y hacia donde circulamos. 
-.       </p>
+    <header class="cabecera">
+        <nav class="menu-principal">
+            <a href="index.html" class="logo"><strong>Zaragoza</strong></a>
+            <ul>
+                <li><a href="./secciones/hotels.html">Hoteles</a></li>
+                <li><a href="./secciones/mapa_transport.html">Mapa de transporte</a></li>
+                <li><a href="./secciones/monuments.html">Monumentos</a></li>
+                <li><a href="./secciones/restaurants.html">Restaurantes</a></li>
+            </ul>
+        </nav>
     </header>
 
     <main>
-        <section>
+        <!-- Cabecera tipo landing: imagen a todo el ancho con el título centrado -->
+        <section class="hero">
+            <h1>Bienvenidos a Zaragoza</h1>
+        </section>
+
+        <!-- Resumen a la derecha de la imagen -->
+                <h2>La ciudad te espera</h2>
+                <p>
+                    Descubre todo lo que nuestra ciudad te ofrece durante la celebración del Festival.
+                    Hemos preparado una guía para que puedas aprovechar al máximo tu visita, con las mejores
+                    recomendaciones de hoteles, monumentos a visitar, restaurantes y gastronomía a probar.
+                    Además, podrás ver el mapa de transporte de nuestra ciudad y saber cómo y hacia dónde circulamos.
+                </p>
+            </div>
+        </section>
+
+        <!-- Vídeo promocional de YouTube -->
+        <section class="video">
+            <h2>Vídeo promocional</h2>
+            <div class="video-contenedor">
+                <iframe src="https://youtu.be/OF3R2FUfWYc"
+                        title="Vídeo promocional de Zaragoza"
+                        allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- Cuadrícula de cards hacia las subpáginas -->
+        <section class="explora">
             <h2>Explora la ciudad</h2>
-            <table border="2">
-                <thead>
-                    <tr>
-                        <th>Seccion</th>
-                        <th>Descripción / Resumen</th>
-                        <th>Imagen</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td><strong>Hoteles</strong></td>
-                        <td>Los mejores hoteles de España te esperan en nuestra ciudad. Tenemos alojamientos ideales, con hoteles 5 estrellas como el PalaFox. 
-                            Gracias a estos hoteles tenemos opciones perfectos para descansar del festival, además de ser céntricos y con opciones económicas excepcionales.</td>
-                        <td><img src=./img/Hoteles_Zaragoza_Index.jpg></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Restaurantes</strong></td>
-                        <td>Disfruta de la gastronomia lonal con nuestra selección de baras de tapas y de restaurantes tradicionales geniales, además de tener opciones económicas perfectas para todos los públicos.</td>
-                        <td><img src="./img/Restaurantes_Zaragoza_Index.jpg"></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Mapa de Transporte</strong></td>
-                        <td>Consulta los horarios, líneas de metro, autobuses y paradas principales para moverte facilmente por tota la ciudad.</td>
-                        <td><img src="./img/Transporte_Zaragoza_index.jpg"></td>
-                    </tr>
-                    <tr>
-                        <td><strong>Monumentos</strong></td>
-                        <td>Explora el patrimonio histórico y cultural visitando los edificios emblemáticos, museos y plazas más destacadas de la ciudad.</td>
-                        <td><img src="./img/Monumentos_Zaragoza_Index.jpg"></td>
-                    </tr>
-                </tbody>
-            </table>
+            <div class="grid-cards">
+
+                <article class="card">
+                    <h3>Hoteles</h3>
+                    <a href="./secciones/hotels.html">
+                        <img src="./img/Hoteles_Zaragoza_Index.jpg" alt="Hotel con piscina en Zaragoza">
+                    </a>
+                    <p>Los mejores hoteles de España te esperan en nuestra ciudad. Tenemos alojamientos ideales, con hoteles 5 estrellas como el PalaFox. 
+                       Gracias a estos hoteles tenemos opciones perfectas para descansar del festival, además de estar perfectamente situados y con opciones económicas excepcionales.</p>
+                    <a href="./secciones/hotels.html" class="boton">Ver hoteles</a>
+                </article>
+
+                <article class="card">
+                    <h3>Restaurantes</h3>
+                    <a href="./secciones/restaurants.html">
+                        <img src="./img/Restaurantes_Zaragoza_Index.jpg" alt="Restaurantes de Zaragoza">
+                    </a>
+                    <p>Disfruta de la gastronomia local con nuestra selección de bares de tapas y de restaurantes tradicionales geniales. Además de tener opciones económicas perfectas para todos los públicos.</p>
+                    <a href="./secciones/restaurants.html" class="boton">Ver restaurantes</a>
+                </article>
+
+                <article class="card">
+                    <h3>Mapa de transporte</h3>
+                    <a href="./secciones/mapa_transport.html">
+                        <img src="./img/Transporte_Zaragoza_index.jpg" alt="Transporte público de Zaragoza">
+                    </a>
+                    <p>Consulta los horarios, líneas de metro, autobuses y paradas principales para moverte facilmente por tota la ciudad.</p>
+                    <a href="./secciones/mapa_transport.html" class="boton">Ver transporte</a>
+                </article>
+
+                <article class="card">
+                    <h3>Monumentos</h3>
+                    <a href="./secciones/monuments.html">
+                        <img src="./img/Monumentos_Zaragoza_Index.jpg" alt="Monumentos de Zaragoza">
+                    </a>
+                    <p>Explora el patrimonio histórico y cultural visitando los edificios más emblemáticos, museos y plazas más destacadas de la ciudad.</p>
+                    <a href="./secciones/monuments.html" class="boton">Ver monumentos</a>
+                </article>
+
+            </div>
         </section>
     </main>
-
 </body>
-
-
 </html>
