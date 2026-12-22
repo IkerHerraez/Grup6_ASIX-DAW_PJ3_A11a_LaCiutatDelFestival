@@ -62,6 +62,17 @@ body {
 }
 
 /* Index */
+
+.bienvenida h1 {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 13px;
+}
+
+.bienvenida h2, p {
+  text-align: center;
+}
+
 .explora h2 { /*centrar el titulo*/
   text-align: center;
   margin-top: 75px;
@@ -394,7 +405,7 @@ footer {
 
 
 
-/* ===== Cabecera y navegación ===== */
+/*Cabecera y navegación*/
 
 .cabecera-nav {
   display: flex;
@@ -433,7 +444,7 @@ footer {
 }
 
 
-/* ===== Introducción a Monumentos ===== */
+/*Introducción a Monumentos*/
 
 .monumentos-intro {
   width: min(1100px, 90%);
@@ -451,7 +462,7 @@ footer {
 }
 
 
-/* ===== Filas Flexbox de Monumentos ===== */
+/*Filas Flexbox de Monumentos*/
 
 .monumentos {
   display: flex;
@@ -513,7 +524,7 @@ footer {
 }
 
 
-/* ===== Adaptación a móvil ===== */
+/*Adaptación a móvil*/
 
 @media (max-width: 700px) {
   .cabecera-nav {
