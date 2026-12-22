@@ -919,7 +919,7 @@ body {
 }
 
 /* RESPONSIVE */
-@media (max-width: 600px) {
+@media (max-width: 600px) 
     .menu-principal {
         flex-direction: column;
         gap: 10px;
