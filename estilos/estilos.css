@@ -324,9 +324,6 @@ footer {
 }
 
 /* Monumentos */
-
-/* ===== Monumentos ===== */
-
 .monumentos {
   display: flex;
   flex-direction: column;
