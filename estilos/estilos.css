@@ -85,6 +85,13 @@ body {
   text-align: center;
 }
 
+.resumen p{
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: justify;
+}
+
 .explora h2 { /*centrar el titulo*/
   text-align: center;
   margin-top: 75px;
