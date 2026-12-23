@@ -6,3 +6,6 @@
 
 - estilos.css -
 · Hecho entre todos donde cada integrante modificaba su sección según como le convenia o pedía el enunciado
+
+- hotels.html - 
+· Hecho por Oriol Vargas
